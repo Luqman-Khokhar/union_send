@@ -1,0 +1,26 @@
+// Shown until the live rates arrive, and kept if they never do. 1 USD in each currency.
+export const SAVED_RATES = {
+  date: 1798761751000,
+  rates: {
+    USD: 1,
+    EUR: 0.945885,
+    GBP: 0.787727,
+    CAD: 1.444155,
+    AUD: 1.543339,
+    AED: 3.6725,
+    SAR: 3.75,
+    SGD: 1.30322,
+    BDT: 125.25188,
+    BRL: 5.71724,
+    EGP: 53.362408,
+    INR: 93.627083,
+    IDR: 18496.743987,
+    KES: 130.076109,
+    MXN: 20.021312,
+    MAD: 10.30155,
+    NGN: 1388.940184,
+    PKR: 276.208039,
+    PHP: 64.326339,
+    VND: 26007.244699,
+  },
+};
